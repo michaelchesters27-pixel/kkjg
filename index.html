@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BTC Smart Money Machine V2.8</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app" class="app">
+      <header>
+        <div>
+          <p class="eyebrow">BTC Smart Money Machine V2.8</p>
+          <h1>M5 BTC Smart Money Control Board</h1>
+          <p class="sub">M5 trader-mode scanner. Main verdict is for 5-minute entries. V3.0 keeps the nearest-zone trader verdict and adds directional confidence colouring: bullish green, bearish red/pink, flash only from 85+. Includes locked M5 plotting zones, closed-candle stability, sweeps, tradable targets and historical tracking.</p>
+        </div>
+        <div class="headerActions">
+          <div class="livePill">⚙ server scheduled</div>
+          <button id="forceScan">↻ Force server scan</button>
+        </div>
+      </header>
+      <div id="error" class="error hidden"></div>
+      <main id="content">
+        <section class="card"><h2>Loading machine data...</h2><p class="muted">Connecting to Supabase and the Netlify server functions.</p></section>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

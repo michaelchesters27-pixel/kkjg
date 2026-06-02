@@ -1,0 +1,16 @@
+{
+  "name": "btc-smart-money-machine-v3-directional-confidence-colour-fix",
+  "version": "3.0.0",
+  "private": true,
+  "description": "BTC Smart Money Machine V2.9 with nearest-zone M5 verdict logic, tradable target selection, locked M5 plotting zones, and closed-candle stability.",
+  "engines": {
+    "node": "20.x",
+    "npm": ">=10 <11"
+  },
+  "scripts": {
+    "build": "node -e \"console.log('BTC Smart Money Machine V3.0: directional confidence colour fix static build ready')\"",
+    "start": "node -e \"console.log('Static Netlify project - no local server required')\""
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
